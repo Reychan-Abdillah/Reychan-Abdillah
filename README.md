@@ -1,113 +1,44 @@
 <p align="center">
-  <img src="img/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" alt="Banner" width="100%">
+  <img src="./card.svg" alt="Reyhan, TypeScript Backend Developer, Tarakan, Kalimantan Utara" width="100%" />
 </p>
-
-<h1 align="center">👋 Hi, I'm <span style="color:#58a6ff;">Reyhan</span></h1>
-<h3 align="center">💻 Fullstack Web Developer | Tarakan, Kalimantan Utara</h3>
 
 <p align="center">
-  Passionate about building scalable web apps, mastering backend architecture, <br/>
-  and crafting modern & clean UI/UX experiences.
+  <a href="mailto:reychanlaptop@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" height="28" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/reychan-abdillah-320aa138a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDloNHYxMkgzek01IDNhMi4zIDIuMyAwIDExMCA0LjZBMi4zIDIuMyAwIDAxNSAzek0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiA0IDAgNC4zIDIuNiA0LjMgNlYyMWgtNHYtNS41YzAtMS40IDAtMy0xLjktM3MtMi4xIDEuNC0yLjEgMi45VjIxaC00eiIvPjwvc3ZnPg%3D%3D" height="28" alt="LinkedIn" /></a>
 </p>
 
----
+### Tech Stack
 
-## 🚀 Tech Stack & Tools
-
-### **Frontend**
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38bdf8?style=for-the-badge&logo=tailwindcss)
-![ShadCN](https://img.shields.io/badge/ShadCN/UI-000?style=for-the-badge)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-000?style=for-the-badge&logo=framer)
-![Redux](https://img.shields.io/badge/Redux-764abc?style=for-the-badge&logo=redux)
-![Zustand](https://img.shields.io/badge/Zustand-443e38?style=for-the-badge)
-![Axios](https://img.shields.io/badge/Axios-5a29e4?style=for-the-badge)
-
----
-
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-000?style=for-the-badge&logo=express)
-![NestJS](https://img.shields.io/badge/NestJS-e0234e?style=for-the-badge&logo=nestjs)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger)
-![JWT](https://img.shields.io/badge/JWT-000?style=for-the-badge&logo=jsonwebtokens)
-![OAuth2](https://img.shields.io/badge/OAuth2.0-3b7ddd?style=for-the-badge)
-![bcrypt](https://img.shields.io/badge/bcrypt-338?style=for-the-badge)
-
----
-
-### **Database**
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-005e86?style=for-the-badge&logo=mysql)
-![Redis](https://img.shields.io/badge/Redis-d82c20?style=for-the-badge&logo=redis)
-![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=for-the-badge&logo=supabase)
-
----
-
-### **DevOps & Deployment**
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx)
-![Railway](https://img.shields.io/badge/Railway-000?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel)
-![Render](https://img.shields.io/badge/Render-2b2e3b?style=for-the-badge)
-![PM2](https://img.shields.io/badge/PM2-2C9FD3?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions)
-
----
-
-### **Testing**
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest)
-![Supertest](https://img.shields.io/badge/Supertest-000?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-f76935?style=for-the-badge&logo=postman)
-
----
-
-### **Version Control**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
----
-
-## 🔥 Featured Projects
-
-| 🚀 Project | 📌 Description | 🧩 Tech |
-|-----------|----------------|---------|
-| [**Portfolio**](https://github.com/Reychan-Abdillah/Personal-Portofolio) | Modern personal portfolio with animations, dark mode & contact form using Google Apps Script | HTML, Tailwind CSS, JavaScript |
-| [**Fullstack-Inventory-Insight**](https://github.com/Reychan-Abdillah/fullstack-inventory-insight) | Modern fullstack web with login, CRUD, analytics, and update email/password | Node.js, Express, MongoDB |
-| [**Secure-Account-Management-system**](https://github.com/Reychan-Abdillah/Secure-Account-Management-system) | Backend-focused account management system featuring modular architecture, authentication flow, validation layer, protected endpoints, and secure credential handling using Node.js, Express, and MongoDB. | Node.js, Express, MongoDB |  
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="mailto:reychanlaptop@gmail.com">
-    <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Reychan-Abdillah">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/reychan-abdillah-320aa138a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://reychan-abdillah.github.io/PORTOFOLIO/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat&logo=nodedotjs&logoColor=5FA04E" height="28" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-161b22?style=flat&logo=express&logoColor=white" height="28" alt="Express" />
+  <img src="https://img.shields.io/badge/Prisma-161b22?style=flat&logo=prisma&logoColor=white" height="28" alt="Prisma" />
+  <br>
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat&logo=mysql&logoColor=4479A1" height="28" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-161b22?style=flat&logo=redis&logoColor=FF4438" height="28" alt="Redis" />
+  <img src="https://img.shields.io/badge/Supabase-161b22?style=flat&logo=supabase&logoColor=3FCF8E" height="28" alt="Supabase" />
+  <br>
+  <img src="https://img.shields.io/badge/JWT-161b22?style=flat&logo=jsonwebtokens&logoColor=white" height="28" alt="JWT" />
+  <img src="https://img.shields.io/badge/Swagger-161b22?style=flat&logo=swagger&logoColor=85EA2D" height="28" alt="Swagger" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-161b22?style=flat&logo=auth0&logoColor=EB5424" height="28" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/bcrypt-161b22?style=flat&logo=letsencrypt&logoColor=white" height="28" alt="bcrypt" />
+  <br>
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat&logo=docker&logoColor=2496ED" height="28" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-161b22?style=flat&logo=nginx&logoColor=009639" height="28" alt="Nginx" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat&logo=githubactions&logoColor=2088FF" height="28" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat&logo=cloudflare&logoColor=F38020" height="28" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-161b22?style=flat&logo=vercel&logoColor=white" height="28" alt="Vercel" />
+  <br>
+  <img src="https://img.shields.io/badge/Jest-161b22?style=flat&logo=jest&logoColor=C21325" height="28" alt="Jest" />
+  <img src="https://img.shields.io/badge/Supertest-161b22?style=flat&logo=testinglibrary&logoColor=white" height="28" alt="Supertest" />
+  <img src="https://img.shields.io/badge/Postman-161b22?style=flat&logo=postman&logoColor=FF6C37" height="28" alt="Postman" />
+  <br>
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat&logo=git&logoColor=F05032" height="28" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat&logo=github&logoColor=white" height="28" alt="GitHub" />
 </p>
-
----
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
 </picture>
-
----
-
-> 💬 *“Code. Learn. Repeat.”*  
-> ⭐ *Don't forget to star the repositories you like!*
