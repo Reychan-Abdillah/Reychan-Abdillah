@@ -10,7 +10,7 @@
 ### Tech Stack
  
 <p>
-  <img src="./stack.png" alt="Backend: Node.js, Express, Prisma. Database: MySQL, Redis, Supabase. Auth &amp; API: JWT, Swagger, OAuth 2.0, bcrypt. Testing: Jest, Supertest, Postman. DevOps: Docker, Nginx, GitHub Actions, Cloudflare, Vercel. Version Control: Git, GitHub." width="80%" />
+  <img src="./stack.png" alt="Backend: Node.js, Express, Prisma. Database: MySQL, Redis, Supabase. Auth &amp; API: Swagger, OAuth 2.0. Testing: Jest, Supertest. DevOps: Docker, Nginx, GitHub Actions, Cloudflare, Vercel." width="80%" />
 </p>
  
 <picture>
@@ -18,6 +18,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
   <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
 </picture>
-
-
-
