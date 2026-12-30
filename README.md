@@ -12,11 +12,10 @@
 <p>
   <img src="./stack.png" alt="Backend: Node.js, Express, Prisma. Database: MySQL, Redis, Supabase. Auth &amp; API: Swagger, OAuth 2.0. Testing: Jest, Supertest. DevOps: Docker, Nginx, GitHub Actions, Cloudflare, Vercel." width="75%" />
 </p>
- 
-<p align="center">
+ <p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg">
-    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg" width="70%">
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Reychan-Abdillah/Reychan-Abdillah/output/pacman-contribution-graph.svg" width="95%">
   </picture>
 </p>
