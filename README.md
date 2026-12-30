@@ -10,31 +10,41 @@
 ### Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat&logo=nodedotjs&logoColor=5FA04E" height="28" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-161b22?style=flat&logo=express&logoColor=white" height="28" alt="Express" />
-  <img src="https://img.shields.io/badge/Prisma-161b22?style=flat&logo=prisma&logoColor=white" height="28" alt="Prisma" />
-  <br>
-  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat&logo=mysql&logoColor=4479A1" height="28" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-161b22?style=flat&logo=redis&logoColor=FF4438" height="28" alt="Redis" />
-  <img src="https://img.shields.io/badge/Supabase-161b22?style=flat&logo=supabase&logoColor=3FCF8E" height="28" alt="Supabase" />
-  <br>
-  <img src="https://img.shields.io/badge/JWT-161b22?style=flat&logo=jsonwebtokens&logoColor=white" height="28" alt="JWT" />
-  <img src="https://img.shields.io/badge/Swagger-161b22?style=flat&logo=swagger&logoColor=85EA2D" height="28" alt="Swagger" />
-  <img src="https://img.shields.io/badge/OAuth%202.0-161b22?style=flat&logo=auth0&logoColor=EB5424" height="28" alt="OAuth 2.0" />
-  <img src="https://img.shields.io/badge/bcrypt-161b22?style=flat&logo=letsencrypt&logoColor=white" height="28" alt="bcrypt" />
-  <br>
-  <img src="https://img.shields.io/badge/Docker-161b22?style=flat&logo=docker&logoColor=2496ED" height="28" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-161b22?style=flat&logo=nginx&logoColor=009639" height="28" alt="Nginx" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat&logo=githubactions&logoColor=2088FF" height="28" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat&logo=cloudflare&logoColor=F38020" height="28" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Vercel-161b22?style=flat&logo=vercel&logoColor=white" height="28" alt="Vercel" />
-  <br>
-  <img src="https://img.shields.io/badge/Jest-161b22?style=flat&logo=jest&logoColor=C21325" height="28" alt="Jest" />
-  <img src="https://img.shields.io/badge/Supertest-161b22?style=flat&logo=testinglibrary&logoColor=white" height="28" alt="Supertest" />
-  <img src="https://img.shields.io/badge/Postman-161b22?style=flat&logo=postman&logoColor=FF6C37" height="28" alt="Postman" />
-  <br>
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat&logo=git&logoColor=F05032" height="28" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat&logo=github&logoColor=white" height="28" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat&logo=nodedotjs&logoColor=5FA04E" height="40" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-161b22?style=flat&logo=express&logoColor=white" height="40" alt="Express" />
+  <img src="https://img.shields.io/badge/Prisma-161b22?style=flat&logo=prisma&logoColor=white" height="40" alt="Prisma" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat&logo=mysql&logoColor=4479A1" height="40" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-161b22?style=flat&logo=redis&logoColor=FF4438" height="40" alt="Redis" />
+  <img src="https://img.shields.io/badge/Supabase-161b22?style=flat&logo=supabase&logoColor=3FCF8E" height="40" alt="Supabase" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/JWT-161b22?style=flat&logo=jsonwebtokens&logoColor=white" height="40" alt="JWT" />
+  <img src="https://img.shields.io/badge/Swagger-161b22?style=flat&logo=swagger&logoColor=85EA2D" height="40" alt="Swagger" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-161b22?style=flat&logo=auth0&logoColor=EB5424" height="40" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/bcrypt-161b22?style=flat&logo=letsencrypt&logoColor=white" height="40" alt="bcrypt" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat&logo=docker&logoColor=2496ED" height="40" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-161b22?style=flat&logo=nginx&logoColor=009639" height="40" alt="Nginx" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat&logo=githubactions&logoColor=2088FF" height="40" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat&logo=cloudflare&logoColor=F38020" height="40" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-161b22?style=flat&logo=vercel&logoColor=white" height="40" alt="Vercel" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Jest-161b22?style=flat&logo=jest&logoColor=C21325" height="40" alt="Jest" />
+  <img src="https://img.shields.io/badge/Supertest-161b22?style=flat&logo=testinglibrary&logoColor=white" height="40" alt="Supertest" />
+  <img src="https://img.shields.io/badge/Postman-161b22?style=flat&logo=postman&logoColor=FF6C37" height="40" alt="Postman" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat&logo=git&logoColor=F05032" height="40" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat&logo=github&logoColor=white" height="40" alt="GitHub" />
 </p>
 
 <picture>
